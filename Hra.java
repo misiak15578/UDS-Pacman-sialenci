@@ -1,15 +1,11 @@
+import fri.shapesge.Manazer;
 
-/**
- * Write a description of class Hra here.
- * 
- * @author (your name) 
- * @version (a version number or a date)
- */
 public class Hra {
-    /**
-     * Constructor for objects of class Hra
-     */
+    private final Manazer manazer;
+    private final Bludisko bludisko;
+
     public Hra() {
-        // initialise instance variables
+        this.manazer = new Manazer();
+        this.bludisko = new Bludisko();
     }
 }
