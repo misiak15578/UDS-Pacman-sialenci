@@ -2,47 +2,76 @@
 import fri.shapesge.Obdlznik;
 
 public class Bludisko {
-    private static final int VELKOST_POLICKA = 25;
+    private static final int VELKOST_POLICKA = 30;
 
-    private static final String[] MAPA = {
-        "###############",
-        "#             #",
-        "# ### ### ### #",
-        "#             #",
-        "# ### # # ### #",
-        "#     # #     #",
-        "##### # # #####",
-        "#             #",
-        "# ### ### ### #",
-        "#             #",
-        "# ### # # ### #",
-        "#     # #     #",
-        "# ### ### ### #",
-        "#             #",
-        "###############"
+    private String[] mapa = {
+        "#####################",
+        "#.........#.........#",
+        "#.###.###.#.###.###.#",
+        "#.###.###.#.###.###.#",
+        "#...................#",
+        "#.###.#.#####.#.###.#",
+        "#.....#...#...#.....#",
+        "#####.### # ###.#####",
+        "#.........#.........#",
+        "#.###.###.#.###.###.#",
+        "#...#...........#...#",
+        "###.#.#.#####.#.#.###",
+        "#.....#...#...#.....#",
+        "#.########.########.#",
+        "#####################"
     };
 
+    private Obdlznik[][] steny;
+    private Bodka[][] bodky;
+
     public Bludisko() {
-        this.zobrazMapu();
+        this.steny = new Obdlznik[mapa.length][mapa[0].length()];
+        this.bodky = new Bodka[mapa.length][mapa[0].length()];
+
+        this.vykresli();
     }
 
-    private void zobrazMapu() {
-        for (int riadok = 0; riadok < MAPA.length; riadok++) {
-            for (int stlpec = 0; stlpec < MAPA[riadok].length(); stlpec++) {
+    private void vykresli() {
+        for (int r = 0; r < mapa.length; r++) {
+            for (int s = 0; s < mapa[r].length(); s++) {
 
-                int x = stlpec * VELKOST_POLICKA;
-                int y = riadok * VELKOST_POLICKA;
+                int x = s * VELKOST_POLICKA;
+                int y = r * VELKOST_POLICKA;
 
-                Obdlznik policko = new Obdlznik(x, y);
-                policko.zmenStrany(VELKOST_POLICKA, VELKOST_POLICKA);
-
-                if (MAPA[riadok].charAt(stlpec) == '#') {
-                    policko.zmenFarbu("blue");
-                } else {
-                    policko.zmenFarbu("black");
+                if (mapa[r].charAt(s) == '#') {
+                    this.steny[r][s] = new Obdlznik(x, y);
+                    this.steny[r][s].zmenStrany(30, 30);
+                    this.steny[r][s].zmenFarbu("#1919FF");
+                    this.steny[r][s].zobraz();
                 }
 
-                policko.zobraz();
+                if (mapa[r].charAt(s) == '.') {
+                    this.bodky[r][s] =
+                        new Bodka(x + 12, y + 12);
+                }
+            }
+        }
+    }
+
+    public boolean jeStena(int r, int s) {
+        if (r < 0 || r >= mapa.length) {
+            return true;
+        }
+
+        if (s < 0 || s >= mapa[0].length()) {
+            return true;
+        }
+
+        return mapa[r].charAt(s) == '#';
+    }
+
+    public void zoberBodku(int r, int s) {
+        if (r >= 0 && r < mapa.length &&
+            s >= 0 && s < mapa[0].length()) {
+
+            if (this.bodky[r][s] != null) {
+                this.bodky[r][s].zjedz();
             }
         }
     }
