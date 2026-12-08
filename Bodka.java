@@ -1,4 +1,3 @@
-
 import fri.shapesge.Kruh;
 
 public class Bodka {
@@ -18,6 +17,13 @@ public class Bodka {
         if (this.viditelna) {
             this.kruh.skry();
             this.viditelna = false;
+        }
+    }
+
+    public void reset() {
+        if (!this.viditelna) {
+            this.kruh.zobraz();
+            this.viditelna = true;
         }
     }
 

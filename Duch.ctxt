@@ -1,8 +1,11 @@
 #BlueJ class context
-#Tue Dec 08 09:15:43 CET 2026
+#Tue Dec 08 13:34:10 CET 2026
 comment0.target=Duch
-comment1.params=riadok stlpec
-comment1.target=Duch(int, int)
-comment2.target=int getRiadok()
-comment3.target=int getStlpec()
-numComments=4
+comment1.params=riadok stlpec farba
+comment1.target=Duch(int, int, java.lang.String)
+comment2.params=bludisko
+comment2.target=void pohyb(Bludisko)
+comment3.target=void reset()
+comment4.target=int getRiadok()
+comment5.target=int getStlpec()
+numComments=6
