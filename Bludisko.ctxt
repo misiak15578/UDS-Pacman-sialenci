@@ -1,6 +1,19 @@
 #BlueJ class context
-#Wed Dec 02 12:46:00 CET 2026
+#Tue Dec 08 13:34:10 CET 2026
 comment0.target=Bludisko
 comment1.target=Bludisko()
-comment2.target=void zobrazMapu()
-numComments=3
+comment10.params=cislo
+comment10.target=int getDuchRiadok(int)
+comment11.params=cislo
+comment11.target=int getDuchStlpec(int)
+comment2.target=void vykresli()
+comment3.params=r s
+comment3.target=boolean jeStena(int, int)
+comment4.params=r s
+comment4.target=void zoberBodku(int, int)
+comment5.target=int getPocetBodiek()
+comment6.target=void reset()
+comment7.target=int getPacmanRiadok()
+comment8.target=int getPacmanStlpec()
+comment9.target=int getPocetDuchov()
+numComments=12

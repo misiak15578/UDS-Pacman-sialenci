@@ -1,0 +1,13 @@
+#BlueJ class context
+#Tue Dec 08 13:23:28 CET 2026
+comment0.target=Pacman
+comment1.params=riadok stlpec
+comment1.target=Pacman(int, int)
+comment2.params=zmenaRiadka zmenaStlpca
+comment2.target=void pohyb(int, int)
+comment3.target=void animuj()
+comment4.params=riadok stlpec
+comment4.target=void reset(int, int)
+comment5.target=int getRiadok()
+comment6.target=int getStlpec()
+numComments=7
