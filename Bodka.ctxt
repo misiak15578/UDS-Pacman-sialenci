@@ -1,0 +1,8 @@
+#BlueJ class context
+#Sat Dec 19 19:06:26 CET 2026
+comment0.target=Bodka
+comment1.params=x y
+comment1.target=Bodka(int, int)
+comment2.target=void zobraz()
+comment3.target=boolean zjedz()
+numComments=4

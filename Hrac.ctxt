@@ -1,0 +1,11 @@
+#BlueJ class context
+#Sat Dec 19 19:07:18 CET 2026
+comment0.target=Hrac
+comment0.text=\n Write a description of class Hrac here.\n \n @author (Saimon) \n @version (a version number or a date)\n
+comment1.target=Hrac()
+comment2.params=body
+comment2.target=void pridajBody(int)
+comment3.target=void odoberZivot()
+comment4.target=int getSkore()
+comment5.target=int getZivoty()
+numComments=6
