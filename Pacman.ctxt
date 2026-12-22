@@ -1,0 +1,16 @@
+#BlueJ class context
+#Tue Dec 22 22:27:57 CET 2026
+comment0.target=Pacman
+comment1.params=bludisko x y
+comment1.target=Pacman(Bludisko, int, int)
+comment2.params=smer
+comment2.target=void zmenSmer(Smer)
+comment3.target=void pohyb()
+comment4.target=void zjedzBodku()
+comment5.target=void animuj()
+comment6.params=x y
+comment6.target=void reset(int, int)
+comment7.target=int getX()
+comment8.target=int getY()
+comment9.target=void prekresli()
+numComments=10
