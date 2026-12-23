@@ -1,0 +1,16 @@
+#BlueJ class context
+#Wed Dec 23 16:09:57 CET 2026
+comment0.target=Hra
+comment1.target=Hra()
+comment10.target=void animacia()
+comment11.target=void vratPostavyNaStart()
+comment12.target=void zobrazInfo()
+comment2.target=void spustiHru()
+comment3.target=void tik()
+comment4.target=void skontrolujKolizie()
+comment5.target=void koniecHry()
+comment6.target=void hore()
+comment7.target=void dole()
+comment8.target=void vlavo()
+comment9.target=void vpravo()
+numComments=13

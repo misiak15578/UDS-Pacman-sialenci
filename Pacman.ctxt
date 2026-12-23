@@ -1,5 +1,5 @@
 #BlueJ class context
-#Tue Dec 22 22:27:57 CET 2026
+#Wed Dec 23 16:09:57 CET 2026
 comment0.target=Pacman
 comment1.params=bludisko x y
 comment1.target=Pacman(Bludisko, int, int)

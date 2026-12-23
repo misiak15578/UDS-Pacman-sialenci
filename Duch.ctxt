@@ -1,0 +1,17 @@
+#BlueJ class context
+#Wed Dec 23 16:09:57 CET 2026
+comment0.target=Duch
+comment1.params=bludisko pacman x y farba
+comment1.target=Duch(Bludisko, Pacman, int, int, java.lang.String)
+comment10.target=void prekresli()
+comment2.target=void pohyb()
+comment3.target=void prenasleduj()
+comment4.target=void reset()
+comment5.target=int getX()
+comment6.target=int getY()
+comment7.params=s
+comment7.target=boolean mozeIst(Smer)
+comment8.target=Smer nahodnySmer()
+comment9.params=s
+comment9.target=void posun(Smer)
+numComments=11
